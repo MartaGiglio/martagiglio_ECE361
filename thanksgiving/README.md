@@ -1,0 +1,1 @@
+I used an AVL tree augmented with subtree sizes to maintain guests in seating order and remove the k-th remaining guest in O(log n) time. I optimized for speed on large inputs, especially when k is large, at the cost of additional memory per guest and more complex code compared with a linked list.
